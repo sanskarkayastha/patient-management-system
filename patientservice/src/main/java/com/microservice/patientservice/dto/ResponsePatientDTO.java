@@ -1,12 +1,10 @@
 package com.microservice.patientservice.dto;
 
-import java.time.LocalDate;
-import java.util.UUID;
-
 public class ResponsePatientDTO {
     private String id;
     private String name;
     private String email;
+    private String address;
     private String dateOfBirth;
     private String registeredDate;
 
@@ -32,6 +30,14 @@ public class ResponsePatientDTO {
 
     public void setEmail(String email) {
         this.email = email;
+    }
+
+    public String getAddress() {
+        return address;
+    }
+
+    public void setAddress(String address) {
+        this.address = address;
     }
 
     public String getDateOfBirth() {
